@@ -1,0 +1,589 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: sans-serif;
+    color: #D9D9D9;
+    background-color: --color-bg-dark;
+}
+
+:root {
+    --color-bg-dark: #0E0D11;
+    --color-bg-secondary: #0F1724;
+    --color-bg-terceary: #0E0F15;
+    --color-bg-a: #0f17243f;
+
+    --color-gray: #D9D9D9;
+    --color-gray-deep: #A4A4A4;
+    --color-line: #696969;
+
+    --color-deep-blue: #7F9FCD;
+    --color-intense-blue: #004AAD;
+    
+    --color-intense-pink: #CB6CE6;
+    --color-hashtag: #E2A9F1;
+
+    --color-linkedin: #0b5cad;
+    --color-linkedin-dark: #084C91;
+
+    --color-gmail: #c52415;
+    --color-gmail-dark: #B3261E;
+}
+
+.main {
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--color-bg-dark);
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+header {
+    width: 100%;
+    background-color: var(--color-bg-dark);
+
+}
+
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+.navbar-z{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--color-bg-dark);
+}
+
+.navbar {
+    width: 100%;
+    min-height: 100px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+
+    padding: 0 8.5%;
+}
+
+.navbar h1 {
+    color: var(--color-gray);
+
+    font-size: 1.4rem;
+    font-weight: 700;
+
+    letter-spacing: 4px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   LINKS DESKTOP
+========================================================= */
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.links a {
+    display: block;
+
+    padding: 10px 8px;
+
+    color: var(--color-gray);
+
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    text-decoration: none;
+
+    transition:
+        color 250ms ease,
+        background-color 250ms ease,
+        transform 250ms ease;
+}
+
+.links a span {
+    color: var(--color-hashtag);
+}
+
+.links a:hover {
+    color: #FFFFFF;
+
+    background-color: #d9d9d91c;
+
+    border-radius: 6px;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   BOTÃO MENU MOBILE
+========================================================= */
+
+.menu-button {
+    display: none;
+    width: 56px;
+    height: 56px;
+    padding: 13px;
+    border: none;
+    border-radius: 5px;
+    background-color: #1B1A20;
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+
+.menu-button span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background-color: var(--color-gray);
+    border-radius: 2px;
+    transition: 300ms ease;
+}
+
+
+/* =========================================================
+   LINHA GRADIENTE
+========================================================= */
+
+.line-gradient {
+    width: 100%;
+    height: 2px;
+    background:
+        linear-gradient(
+            to right,
+            var(--color-intense-blue),
+            var(--color-intense-pink)
+        );
+}
+
+
+/* =========================================================
+   ABOUT / HERO DESKTOP
+========================================================= */
+
+.about {
+    width: 100%;
+    height: 100vh;
+    min-height: calc(100vh - 102px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10%;
+    padding: 70px 8.5%;
+}
+
+.content-about {
+    width: 500px;
+    max-width: 100%;
+}
+
+.content-about h2 {
+    margin-bottom: 32px;
+    color: var(--color-deep-blue);
+    font-size: clamp(2.4rem, 3.2vw, 3rem);
+    font-weight: 700;
+    line-height: 0.95;
+    letter-spacing: -1px;
+}
+
+.content-about h2 span {
+    display: block;
+    color: #FFFFFF;
+}
+
+
+/* =========================================================
+   DESCRIÇÃO
+========================================================= */
+
+.content-about p {
+    max-width: 530px;
+    color: var(--color-gray-deep);
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 1.35;
+}
+
+
+/* =========================================================
+   BOTÕES DE CONTATO
+========================================================= */
+
+.buttons-contact {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 32px;
+}
+
+.contact-button {
+    min-width: 160px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #FFFFFF;
+    transition:
+        transform 250ms ease,
+        box-shadow 250ms ease,
+        background-color 250ms ease;
+}
+
+.contact-button img {
+    width: 21px;
+    height: 21px;
+
+    object-fit: contain;
+}
+
+.contact-button:hover {
+    transform: translateY(-3px);
+}
+
+
+/* LinkedIn */
+
+.contact-button.linkedin {
+    background-color: var(--color-linkedin);
+    box-shadow:
+        0 5px 18px rgba(10, 102, 194, 0.20);
+}
+
+.contact-button.linkedin:hover {
+    background-color: var(--color-linkedin-dark);
+    box-shadow:
+        0 8px 25px rgba(10, 102, 194, 0.30);
+}
+
+
+/* Gmail */
+
+.contact-button.gmail {
+    background-color: var(--color-gmail);
+
+    box-shadow:
+        0 5px 18px rgba(234, 67, 53, 0.20);
+}
+
+.contact-button.gmail:hover {
+    background-color: var(--color-gmail-dark);
+
+    box-shadow:
+        0 8px 25px rgba(234, 67, 53, 0.30);
+}
+
+
+/* =========================================================
+   FOTO DE PERFIL
+========================================================= */
+
+.image-profile {
+    width: 290px;
+    height: 290px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-profile img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    display: block;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .about {
+        gap: 6%;
+        padding: 60px 5%;
+    }
+
+    .content-about h2 {
+        font-size: 2.4rem;
+    }
+
+    .image-profile {
+        width: 240px;
+        height: 240px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    /* -------------------------
+       NAVBAR
+    ------------------------- */
+
+    .navbar {
+        min-height: 122px;
+
+        padding: 0 30px;
+    }
+
+    .navbar h1 {
+        font-size: 1.2rem;
+
+        letter-spacing: 4px;
+    }
+
+    /* botão aparece */
+
+    .menu-button {
+        display: flex;
+    }
+
+
+    /* -------------------------
+       MENU MOBILE
+    ------------------------- */
+
+    .links {
+        position: absolute;
+
+        top: 100%;
+
+        left: 0;
+
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 10px;
+
+        padding: 15px 14px 20px;
+
+        background-color: #0E0D11;
+
+        border-bottom: 1px solid #25242A;
+
+        /* fechado */
+        max-height: 0;
+
+        overflow: hidden;
+
+        opacity: 0;
+
+        pointer-events: none;
+
+        transform: translateY(-10px);
+
+        transition:
+            max-height 400ms ease,
+            opacity 300ms ease,
+            transform 300ms ease;
+    }
+
+
+    /* menu aberto */
+
+    .links.menu-open {
+        max-height: 350px;
+
+        opacity: 1;
+
+        pointer-events: auto;
+
+        transform: translateY(0);
+    }
+
+
+    .links a {
+        width: 100%;
+
+        padding: 11px 28px;
+
+        border: 1px solid #25242A;
+
+        border-radius: 4px;
+
+        background-color: #101014;
+
+        font-size: 0.9rem;
+
+        letter-spacing: 2px;
+    }
+
+    .links a:hover {
+        background-color: #18171D;
+
+        transform: none;
+    }
+
+
+    /* -------------------------
+       HERO
+    ------------------------- */
+
+    .about {
+        min-height: calc(100vh - 124px);
+
+        flex-direction: column-reverse;
+
+        justify-content: flex-start;
+
+        gap: 48px;
+
+        padding:
+            88px
+            30px
+            60px;
+    }
+
+
+    .content-about {
+        width: 100%;
+
+        text-align: center;
+    }
+
+
+    .content-about h2 {
+        margin-bottom: 25px;
+
+        font-size: 2rem;
+
+        line-height: 1;
+    }
+
+
+    .content-about p {
+        max-width: 390px;
+
+        margin: 0 auto;
+
+        font-size: 0.95rem;
+
+        line-height: 1.4;
+    }
+
+
+    /* -------------------------
+       FOTO
+    ------------------------- */
+
+    .image-profile {
+        width: 130px;
+        height: 130px;
+    }
+
+
+    /* -------------------------
+       BOTÕES
+    ------------------------- */
+
+    .buttons-contact {
+        justify-content: center;
+
+        gap: 10px;
+
+        margin-top: 28px;
+    }
+
+    .contact-button {
+        min-width: 140px;
+
+        padding: 11px 14px;
+
+        font-size: 0.75rem;
+    }
+
+    .contact-button img {
+        width: 19px;
+        height: 19px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE PEQUENO
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .navbar h1 {
+        font-size: 1.05rem;
+    }
+
+    .menu-button {
+        width: 52px;
+        height: 52px;
+    }
+
+    .about {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .content-about h2 {
+        font-size: 1.75rem;
+    }
+
+    .content-about p {
+        font-size: 0.9rem;
+    }
+
+    .contact-button {
+        min-width: 125px;
+
+        padding: 10px 10px;
+
+        gap: 7px;
+    }
+}

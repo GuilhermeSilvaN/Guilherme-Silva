@@ -1,0 +1,234 @@
+@import 'style.css';
+/*===================================
+  FOOTER
+===================================*/
+
+footer{
+    width: 100%;
+    margin-top: 70px;
+    border-top: 1px solid var(--color-line);
+}
+
+.contacts{
+    padding: 50px 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contacts .contact-middle{
+    width: 100%;
+    padding: 110px 0px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 30px;
+    border-bottom: 1px solid var(--color-line);
+    margin-bottom: 50px;
+}
+
+.contact-middle .about-me{
+    width: 600px;
+}
+.about-me h4{
+    font-size: 20px;
+    padding: 10px 0px;
+}
+
+.about-me p{
+    color: var(--color-gray-deep);
+}
+
+/*==========================
+    CONTACT SEND EMAIL
+
+    .form-c
+        label
+            text
+            span
+        
+        .send-message
+            input type=text
+            button
+==========================*/
+.form-c{
+    height: auto;
+}
+
+.form-c label{
+    color: var(--color-gray);
+    font-size: 17px;
+    font-weight: 600;
+}
+.form-c label span{
+    color: var(--color-gray-deep);
+}
+
+.send-message input[type=text]{
+    width: 330px;
+    padding:  15px 10px;
+    background-color: #17192b;
+    color: #fff;
+    font-size: 15px;
+    border: none;
+}
+
+.send-message button{
+    padding: 10px 20px;
+    font-weight: 600;
+    font-size: 15px;
+    border: none;
+    background-color:var(--color-linkedin); 
+    color: #fff;
+    cursor: pointer;
+    transition: 300ms;
+}
+
+.send-message button:hover{
+    background-color: #6363fd;
+}
+
+
+/*=========================
+    CONTACTS SOCIALS
+
+    .contact-a-message
+        .footerbar
+            .links-formation
+                h4
+                .links-form
+                    a
+                    a
+                    a
+                    a
+            
+            .links-projects
+                h4
+                .links-form
+                    q
+                    q
+                    q
+                    q
+            .links-contacts
+                h4
+                .links-form
+                    s
+                    s
+                    s
+                    s
+=========================*/
+.contact-a-message{
+    width: 80%;
+    padding: 70px 20px;
+}
+
+.footerbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.links-contacts h4{
+    font-size: 18px;
+    color: var(--color-gray);
+    margin-bottom: 20px;
+}
+
+.links-contacts .links-form{
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+.links-form a{
+    text-decoration: none;
+    color: var(--color-gray-deep);
+    padding: 10px 0px;
+    display: flex;
+}
+
+.links-form a:hover{
+    color: var(--color-hashtag);
+}
+
+.social{
+    width: 23px;
+    height: 23px;
+    margin-right: 10px;
+
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#social_1{
+    background-image: url("../assets/social_imgs/instagram.png");
+}
+#social_2{
+    background-image: url("../assets/social_imgs/github1.png");
+}
+#social_3{
+    background-image: url("../assets/social_imgs/linkedin.png");
+}
+#social_4{
+    background-image: url("../assets/social_imgs/gmail.png");
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 996px) {
+
+    .footerbar .links-contacts{
+        width: 50%;
+    }
+    .contact-a-message{
+        width: 100%;
+    }
+}
+
+
+/*=========================
+    MOBILE
+=========================*/
+@media (max-width: 700px){
+    .contacts{
+        padding: 50px 10px;
+    }
+
+    .contact-a-message{
+        width: 100%;
+    }
+    
+    .contact-middle .about-me{
+        width: 100%;
+        padding: 0px 16px;
+        margin-bottom: 20px;
+    }
+
+    .contact-a-message{
+        padding: 50px 20px;
+    }
+}
+
