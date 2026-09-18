@@ -10,14 +10,6 @@ menuButton.addEventListener("click", () => {
     menuButton.setAttribute("aria-expanded", isOpen);
 });
 
-//cursor light
-const cursorLight = document.querySelector(".cursor-light");
-
-document.addEventListener("mousemove", (event) => {
-    cursorLight.style.left = `${event.clientX}px`;
-    cursorLight.style.top = `${event.clientY}px`;
-});
-
 
 //send-me message email
 
